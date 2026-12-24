@@ -19,14 +19,14 @@
   </defs>
   <rect x="24" y="54" width="432" height="10" rx="5" fill="#21262d"/>
   <g clip-path="url(#truestats-lang-bar)">
-    <rect x="24.00" y="54" width="190.12" height="10" fill="#4F5D95"/>
-    <rect x="214.12" y="54" width="94.24" height="10" fill="#f1e05a"/>
-    <rect x="308.36" y="54" width="50.84" height="10" fill="#3178c6"/>
-    <rect x="359.19" y="54" width="36.24" height="10" fill="#663399"/>
-    <rect x="395.43" y="54" width="12.07" height="10" fill="#00B4AB"/>
-    <rect x="407.50" y="54" width="11.59" height="10" fill="#427819"/>
-    <rect x="419.09" y="54" width="10.45" height="10" fill="#67b8de"/>
-    <rect x="429.54" y="54" width="9.17" height="10" fill="#e34c26"/>
+    <rect x="24.00" y="54" width="190.13" height="10" fill="#4F5D95"/>
+    <rect x="214.13" y="54" width="94.22" height="10" fill="#f1e05a"/>
+    <rect x="308.35" y="54" width="50.86" height="10" fill="#3178c6"/>
+    <rect x="359.21" y="54" width="36.25" height="10" fill="#663399"/>
+    <rect x="395.46" y="54" width="12.06" height="10" fill="#00B4AB"/>
+    <rect x="407.52" y="54" width="11.58" height="10" fill="#427819"/>
+    <rect x="419.10" y="54" width="10.44" height="10" fill="#67b8de"/>
+    <rect x="429.55" y="54" width="9.17" height="10" fill="#e34c26"/>
     <rect x="438.72" y="54" width="17.28" height="10" fill="#8b949e"/>
   </g>
   <g>
